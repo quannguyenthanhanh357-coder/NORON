@@ -1,0 +1,8 @@
+# Thư viện cần cài đặt để chạy cnn_color_main.py
+# Chạy lệnh: pip install -r requirements.txt
+
+tensorflow>=2.10.0
+opencv-python>=4.6.0
+numpy>=1.23.0
+Pillow>=9.0.0
+scipy>=1.9.0
